@@ -1,0 +1,72 @@
+
+.skills {
+  border-top: 1px solid var(--border-color);
+}
+
+.skills-list {
+  border-top: 1px solid var(--border-color);
+}
+
+.skill-group {
+  border-bottom: 1px solid var(--border-color);
+  padding: 25px 5px;
+}
+
+.skill-group summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.skill-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.skill-arrow {
+  color: var(--accent);
+  font-size: 23px;
+  transition: 0.3s;
+}
+
+.skill-group[open] .skill-arrow {
+  transform: rotate(45deg);
+}
+
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+  animation: skillFade 0.3s ease;
+}
+
+.skill-tag {
+  padding: 10px 17px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  color: var(--light-accent);
+  background-color: var(--card-color);
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.skill-tag:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+@keyframes skillFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,56 @@
+
+.services {
+  border-top: 1px solid var(--border-color);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+.service-number {
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.service-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  margin: 22px 0 12px;
+}
+
+.service-card p {
+  color: var(--secondary-text);
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+.service-arrow {
+  display: block;
+  text-align: right;
+  color: var(--accent);
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,48 @@
+
+.certificates {
+  border-top: 1px solid var(--border-color);
+}
+
+.certificate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.certificate-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px;
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.certificate-icon {
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.certificate-card span {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.certificate-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.certificate-card p {
+  color: var(--secondary-text);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.certificate-card small {
+  color: var(--secondary-text);
+  font-size: 12px;
+}
