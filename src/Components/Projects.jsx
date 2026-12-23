@@ -62,7 +62,7 @@ function Projects() {
       description:
         "A personal developer portfolio showcasing my skills, projects, experience and freelance services.",
       tech: ["React", "CSS", "JavaScript"],
-      github: ""
+      github: "https://github.com/krisha-rav/Developer-Portfolio"
     }
   ];
 

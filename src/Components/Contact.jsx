@@ -42,7 +42,7 @@ function Contact() {
           </a>
 
           <a
-            href="YOUR_LINKEDIN_URL"
+            href="www.linkedin.com/in/krisha-raval-b332b2416"
             target="_blank"
             rel="noreferrer"
           >
